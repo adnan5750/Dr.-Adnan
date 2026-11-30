@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "Google Scholar",
   "profile": {
-    "citations": 5188,
+    "citations": 5207,
     "h_index": 44,
     "i10_index": 96
   },
@@ -165,7 +165,7 @@
       "authors": "A Ghaffar, M Adnan, Z Irshad, R Hussain, A Ghaffar, HW Darwish, ...",
       "venue": "Journal of Physics and Chemistry of Solids 200, 112610, 2025",
       "year": 2025,
-      "citations": 44,
+      "citations": 45,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:NhqRSupF_l8C",
       "doi": ""
     },
@@ -201,7 +201,7 @@
       "authors": "M Adnan, Z Irshad, J Lim",
       "venue": "Solar Energy 286, 113190, 2025",
       "year": 2025,
-      "citations": 30,
+      "citations": 31,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:b0M2c_1WBrUC",
       "doi": "10.1016/j.solener.2024.113190"
     },
@@ -210,7 +210,7 @@
       "authors": "N Shahzad, SAS Chatha, R Hussain, S Hussain, J Iqbal, M Adnan",
       "venue": "Journal of Fluorescence 35 (11), 10499-10524, 2025",
       "year": 2025,
-      "citations": 26,
+      "citations": 28,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:UxriW0iASnsC",
       "doi": ""
     },
@@ -264,7 +264,7 @@
       "authors": "Z Irshad, M Hussain, R Hussain, M Adnan",
       "venue": "International Journal of Molecular Sciences 26 (7), 3314, 2025",
       "year": 2025,
-      "citations": 11,
+      "citations": 12,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:nb7KW1ujOQ8C",
       "doi": "10.3390/ijms26073314"
     },
@@ -381,7 +381,7 @@
       "authors": "M Adnan, W Lee, Z Irshad, S Kim, S Yun, H Han, HS Chang, J Lim",
       "venue": "Small 20 (37), 2402268, 2024",
       "year": 2024,
-      "citations": 55,
+      "citations": 57,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:ZHo1McVdvXMC",
       "doi": "10.1002/smll.202402268"
     },
@@ -390,7 +390,7 @@
       "authors": "Z Irshad, W Lee, M Adnan, Y Choi, T Park, J Lim",
       "venue": "Small Methods 8 (2), 2300238, 2024",
       "year": 2024,
-      "citations": 32,
+      "citations": 33,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:GnPB-g6toBAC",
       "doi": "10.1002/smtd.202300238"
     },
@@ -413,6 +413,15 @@
       "doi": "10.1021/acsomega.4c07436"
     },
     {
+      "title": "Recent advancements and challenges in highly stable all-inorganic perovskite solar cells",
+      "authors": "S Kim, M Adnan, Z Irshad, W Lee, S Yun, H Han, J Lim",
+      "venue": "Materials Today Electronics 10, 100127, 2024",
+      "year": 2024,
+      "citations": 18,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:_xSYboBqXhAC",
+      "doi": ""
+    },
+    {
       "title": "Impact of end‐capped engineering on the optoelectronic characteristics of pyrene‐based non‐fullerene acceptors for organic photovoltaics",
       "authors": "Qundeel, M Adnan, R Hussain, RA Shehzad, S Muhammad, G Mustafa, ...",
       "venue": "International Journal of Quantum Chemistry 124 (5), e27344, 2024",
@@ -420,15 +429,6 @@
       "citations": 18,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:pqnbT2bcN3wC",
       "doi": "10.1002/qua.27344"
-    },
-    {
-      "title": "Recent advancements and challenges in highly stable all-inorganic perovskite solar cells",
-      "authors": "S Kim, M Adnan, Z Irshad, W Lee, S Yun, H Han, J Lim",
-      "venue": "Materials Today Electronics 10, 100127, 2024",
-      "year": 2024,
-      "citations": 17,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:_xSYboBqXhAC",
-      "doi": ""
     },
     {
       "title": "Correlating chemical structure and charge carrier dynamics in phenanthrocarbazole‐based hole transporting materials for efficient perovskite solar cells",
@@ -597,7 +597,7 @@
       "authors": "A Shafiq, M Adnan, R Hussain, Z Irshad, U Farooq, S Muhammad",
       "venue": "ACS omega 8 (39), 35937, 2023",
       "year": 2023,
-      "citations": 41,
+      "citations": 42,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:70eg2SAEIzsC",
       "doi": "10.1021/acsomega.3c03790"
     },
@@ -795,7 +795,7 @@
       "authors": "Z Irshad, M Adnan, JK Lee",
       "venue": "Journal of Physics and Chemistry of Solids 160, 110374, 2022",
       "year": 2022,
-      "citations": 45,
+      "citations": 46,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:QIV2ME_5wuYC",
       "doi": "10.1016/j.jpcs.2021.110374"
     },
@@ -804,7 +804,7 @@
       "authors": "MY Mehboob, R Hussain, M Adnan, Z Irshad, M Khalid",
       "venue": "Physica B: Condensed Matter 625, 413465, 2022",
       "year": 2022,
-      "citations": 44,
+      "citations": 45,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:ZeXyd9-uunAC",
       "doi": "10.1016/j.physb.2021.413465"
     },
@@ -921,7 +921,7 @@
       "authors": "SA Siddique, M Arshad, S Naveed, MY Mehboob, M Adnan, R Hussain, ...",
       "venue": "RSC advances 11 (44), 27570-27582, 2021",
       "year": 2021,
-      "citations": 77,
+      "citations": 78,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:9ZlFYXVOiuMC",
       "doi": "10.1039/d1ra04529f"
     },
@@ -944,6 +944,15 @@
       "doi": "10.1016/j.synthmet.2021.116800"
     },
     {
+      "title": "Enhancement in the photovoltaic properties of hole transport materials by end‐capped donor modifications for solar cell applications",
+      "authors": "MY Mehboob, R Hussain, Z Irshad, M Adnan",
+      "venue": "Bulletin of the Korean Chemical Society 42 (4), 597-610, 2021",
+      "year": 2021,
+      "citations": 64,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:MXK_kJrjxJIC",
+      "doi": "10.1002/bkcs.12238"
+    },
+    {
       "title": "Efficient Cu Decorated Inorganic B12P12 Nanoclusters for Sensing Toxic COCl2 Gas: A Detailed DFT Study",
       "authors": "F Younas, MY Mehboob, K Ayub, R Hussain, A Umar, MU Khan, Z Irshad, ...",
       "venue": "Journal of Computational Biophysics and Chemistry 20 (01), 85-97, 2021",
@@ -960,15 +969,6 @@
       "citations": 63,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:aqlVkmm33-oC",
       "doi": ""
-    },
-    {
-      "title": "Enhancement in the photovoltaic properties of hole transport materials by end‐capped donor modifications for solar cell applications",
-      "authors": "MY Mehboob, R Hussain, Z Irshad, M Adnan",
-      "venue": "Bulletin of the Korean Chemical Society 42 (4), 597-610, 2021",
-      "year": 2021,
-      "citations": 63,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:MXK_kJrjxJIC",
-      "doi": "10.1002/bkcs.12238"
     },
     {
       "title": "Banana-shaped nonfullerene acceptor molecules for highly stable and efficient organic solar cells",
@@ -1034,6 +1034,15 @@
       "doi": "10.1007/s11082-021-03162-w"
     },
     {
+      "title": "A systematic and comparative analysis of four major classes of DFT functionals to compute linear and nonlinear optical properties of benchmark molecules",
+      "authors": "A Waheed, S Muhammad, MA Gilani, M Adnan, Z Aloui",
+      "venue": "Journal of Computational Biophysics and Chemistry 20 (05), 517-528, 2021",
+      "year": 2021,
+      "citations": 25,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:7PzlFSSx8tAC",
+      "doi": "10.1142/s2737416521500307"
+    },
+    {
       "title": "Designing and Encapsulation of Inorganic Nanoclusters with Be, Mg, and Ca Metals for Efficient Hydrogen Adsorption: A Step Forward Towards Hydrogen …",
       "authors": "MY Mehboob, R Hussain, Z Irshad, U Farwa, M Adnan, S Muhammad",
       "venue": "Journal of Computational Biophysics and Chemistry 20 (07), 687-705, 2021",
@@ -1041,15 +1050,6 @@
       "citations": 24,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:L8Ckcad2t8MC",
       "doi": ""
-    },
-    {
-      "title": "A systematic and comparative analysis of four major classes of DFT functionals to compute linear and nonlinear optical properties of benchmark molecules",
-      "authors": "A Waheed, S Muhammad, MA Gilani, M Adnan, Z Aloui",
-      "venue": "Journal of Computational Biophysics and Chemistry 20 (05), 517-528, 2021",
-      "year": 2021,
-      "citations": 24,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:7PzlFSSx8tAC",
-      "doi": "10.1142/s2737416521500307"
     },
     {
       "title": "Adsorption of phosgene gas on pristine and copper-decorated B12N12 nanocages: a comparative DFT study",
@@ -1110,7 +1110,7 @@
       "authors": "SA Siddique, MBA Siddique, R Hussain, X Liu, MY Mehboob, Z Irshad, ...",
       "venue": "Computational and Theoretical Chemistry 1191, 113045, 2020",
       "year": 2020,
-      "citations": 116,
+      "citations": 117,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:0EnyYjriUFMC",
       "doi": "10.1016/j.comptc.2020.113045"
     },
@@ -1137,7 +1137,7 @@
       "authors": "M Adnan, Z Irshad, JK Lee",
       "venue": "RSC advances 10 (48), 29010-29017, 2020",
       "year": 2020,
-      "citations": 101,
+      "citations": 102,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:ufrVoPGSRksC",
       "doi": "10.1039/d0ra06074g"
     },
@@ -1164,7 +1164,7 @@
       "authors": "M Adnan, JK Lee",
       "venue": "Scientific reports 8 (1), 2168, 2018",
       "year": 2018,
-      "citations": 195,
+      "citations": 196,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:9yKSN-GCB0IC",
       "doi": "10.1038/s41598-018-20296-2"
     },
@@ -1173,7 +1173,7 @@
       "authors": "M Adnan, J Iqbal, S BiBi, R Hussain, MN Akhtar, MA Rashid, B Eliasson, ...",
       "venue": "Zeitschrift für Physikalische Chemie 231 (6), 1127-1139, 2017",
       "year": 2017,
-      "citations": 119,
+      "citations": 120,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:qjMakFHDy7sC",
       "doi": "10.1515/zpch-2016-0790"
     },
