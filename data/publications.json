@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source": "Google Scholar",
   "profile": {
-    "citations": 5207,
+    "citations": 5223,
     "h_index": 44,
     "i10_index": 96
   },
@@ -12,7 +12,7 @@
       "authors": "M Hussain, H Naz, Z Irshad, R Hussain, HW Darwish, M Ahmed, ...",
       "venue": "Journal of Computational Biophysics and Chemistry 25 (11), 2469-2492, 2026",
       "year": 2026,
-      "citations": 18,
+      "citations": 19,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:08ZZubdj9fEC",
       "doi": "10.1142/S2737416526500183"
     },
@@ -21,7 +21,7 @@
       "authors": "A Shafiq, M Hussain, R Hussain, Z Irshad, HW Darwish, M Ahmed, ...",
       "venue": "Energy Technology 14 (1), e202501285, 2026",
       "year": 2026,
-      "citations": 10,
+      "citations": 11,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:tOudhMTPpwUC",
       "doi": "10.1002/ente.202501285"
     },
@@ -30,7 +30,7 @@
       "authors": "S Iqbal, Z Irshad, R Hussain, HW Darwish, M Ahmed, U Farooq, ...",
       "venue": "Journal of Computational Biophysics and Chemistry 25 (02), 213-234, 2026",
       "year": 2026,
-      "citations": 4,
+      "citations": 5,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:KxtntwgDAa4C",
       "doi": "10.1142/S2737416525500449"
     },
@@ -39,7 +39,7 @@
       "authors": "A Anwar, Z Irshad, R Hussain, M Imran, M Adnan",
       "venue": "Solar Energy 314, 114670, 2026",
       "year": 2026,
-      "citations": 3,
+      "citations": 4,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:fQNAKQ3IYiAC",
       "doi": "10.1016/j.solener.2026.114670"
     },
@@ -51,6 +51,24 @@
       "citations": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:geHnlv5EZngC",
       "doi": ""
+    },
+    {
+      "title": "Investigating Charge-Carrier Dynamics in Heteroatom-Functionalized Triphenylamine Hole Transport Materials for Perovskite Solar Cells",
+      "authors": "F Iram, Z Irshad, R Hussain, M Imran, M Ahmed, M Adnan, JK Lee",
+      "venue": "Journal of Fluorescence, 1-24, 2026",
+      "year": 2026,
+      "citations": 2,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:D_sINldO8mEC",
+      "doi": "10.1007/s10895-026-04889-z"
+    },
+    {
+      "title": "Enhancement in Optical and Optoelectronic Properties of Fluorinated Non-Fused Ring Electron Acceptors for Efficient Organic Photovoltaics",
+      "authors": "UE Habiba, R Hussain, Z Irshad, HW Darwish, SP Bhujbal, MA Ayub, ...",
+      "venue": "Journal of Computational Biophysics and Chemistry, 1-24, 2026",
+      "year": 2026,
+      "citations": 2,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:VOx2b1Wkg3QC",
+      "doi": "10.1142/S2737416526500882"
     },
     {
       "title": "Elucidating the impact of photo-isomeric dithienylcyclopentene-based molecular switches for efficient nonlinear optics",
@@ -80,13 +98,13 @@
       "doi": "10.1039/D5SU00499C"
     },
     {
-      "title": "Investigating Charge-Carrier Dynamics in Heteroatom-Functionalized Triphenylamine Hole Transport Materials for Perovskite Solar Cells",
-      "authors": "F Iram, Z Irshad, R Hussain, M Imran, M Ahmed, M Adnan, JK Lee",
-      "venue": "Journal of Fluorescence, 1-24, 2026",
+      "title": "Elucidating the potential of phenoxazine-based molecules as donors for organic and as hole transport materials for efficient perovskite solar cells",
+      "authors": "A Ghaffar, Z Irshad, R Hussain, A Ghaffar, HW Darwish, F Zafar, Z Huma, ...",
+      "venue": "Journal of Materials Science, 1-27, 2026",
       "year": 2026,
       "citations": 1,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:D_sINldO8mEC",
-      "doi": "10.1007/s10895-026-04889-z"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:eJXPG6dFmWUC",
+      "doi": "10.1007/s10853-026-13326-2"
     },
     {
       "title": "Effect of molecular planarity and aromaticity on third-order NLO polarizability for exploration of fused heterocyclic carbazole derivatives",
@@ -96,15 +114,6 @@
       "citations": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:5Ul4iDaHHb8C",
       "doi": "10.1142/S0217979226501237"
-    },
-    {
-      "title": "Enhancement in Optical and Optoelectronic Properties of Fluorinated Non-Fused Ring Electron Acceptors for Efficient Organic Photovoltaics",
-      "authors": "UE Habiba, R Hussain, Z Irshad, HW Darwish, SP Bhujbal, MA Ayub, ...",
-      "venue": "Journal of Computational Biophysics and Chemistry, 1-24, 2026",
-      "year": 2026,
-      "citations": 1,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:VOx2b1Wkg3QC",
-      "doi": "10.1142/S2737416526500882"
     },
     {
       "title": "Strategic π-bridge modification of a BODIPY-based donor for enhanced charge transport and photovoltaic efficiency in organic solar cells",
@@ -150,15 +159,6 @@
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:eflP2zaiRacC",
       "doi": "10.1016/j.surfin.2026.110282"
-    },
-    {
-      "title": "Elucidating the potential of phenoxazine-based molecules as donors for organic and as hole transport materials for efficient perovskite solar cells",
-      "authors": "A Ghaffar, Z Irshad, R Hussain, A Ghaffar, HW Darwish, F Zafar, Z Huma, ...",
-      "venue": "Journal of Materials Science, 1-27, 2026",
-      "year": 2026,
-      "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:eJXPG6dFmWUC",
-      "doi": "10.1007/s10853-026-13326-2"
     },
     {
       "title": "Advancing heteroatom-enhanced A-DA’DA pentacyclic small molecule-based acceptors to improve the optoelectronic characteristics for organic photovoltaics",
@@ -462,7 +462,7 @@
       "authors": "Z Irshad, M Adnan, HJ Kim, JK Lee",
       "venue": "Bulletin of the Korean Chemical Society 45 (7), 631-638, 2024",
       "year": 2024,
-      "citations": 14,
+      "citations": 15,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:3s1wT3WcHBgC",
       "doi": "10.1002/bkcs.12882"
     },
@@ -561,7 +561,7 @@
       "authors": "R Hussain, M Adnan, K Atiq, MU Khan, ZH Farooqi, J Iqbal, R Begum",
       "venue": "Solar Energy 253, 187-198, 2023",
       "year": 2023,
-      "citations": 80,
+      "citations": 82,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:bEWYMUwI8FkC",
       "doi": "10.1016/j.solener.2023.02.016"
     },
@@ -602,6 +602,15 @@
       "doi": "10.1021/acsomega.3c03790"
     },
     {
+      "title": "The future of energy storage: Advancements and roadmaps for lithium-ion batteries",
+      "authors": "M Adnan",
+      "venue": "International Journal of Molecular Sciences 24 (8), 7457, 2023",
+      "year": 2023,
+      "citations": 42,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:M3NEmzRMIkIC",
+      "doi": "10.3390/ijms24087457"
+    },
+    {
       "title": "Fused ring pyrrolo [3, 2-b] pyrrole-based tilde-shaped acceptor molecules for highly efficient organic solar cells",
       "authors": "K Atiq, M Adnan, S Muhammad, R Hussain, Z Irshad, MU Khan",
       "venue": "Journal of Physics and Chemistry of Solids 176, 111228, 2023",
@@ -609,15 +618,6 @@
       "citations": 40,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:iH-uZ7U-co4C",
       "doi": "10.1016/j.jpcs.2023.111228"
-    },
-    {
-      "title": "The future of energy storage: Advancements and roadmaps for lithium-ion batteries",
-      "authors": "M Adnan",
-      "venue": "International Journal of Molecular Sciences 24 (8), 7457, 2023",
-      "year": 2023,
-      "citations": 40,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:M3NEmzRMIkIC",
-      "doi": "10.3390/ijms24087457"
     },
     {
       "title": "Modeling of conjugated core-based non-fullerene acceptor materials for organic photovoltaic applications",
@@ -642,7 +642,7 @@
       "authors": "M Ambreen, M Adnan, R Hussain, Z Irshad, J Yaqoob, MU Khan, F Zafar",
       "venue": "Journal of Physics and Chemistry of Solids 182, 111581, 2023",
       "year": 2023,
-      "citations": 29,
+      "citations": 30,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:RYcK_YlVTxYC",
       "doi": "10.1016/j.jpcs.2023.111581"
     },
@@ -885,7 +885,7 @@
       "authors": "MY Mehboob, MU Khan, R Hussain, K Ayub, A Sattar, MK Ahmad, ...",
       "venue": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy 244, 118873, 2021",
       "year": 2021,
-      "citations": 156,
+      "citations": 155,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:UebtZRa9Y70C",
       "doi": "10.1016/j.saa.2020.118873"
     },
@@ -894,7 +894,7 @@
       "authors": "R Hussain, MY Mehboob, MU Khan, M Khalid, Z Irshad, R Fatima, ...",
       "venue": "Journal of Materials Science 56 (8), 5113-5131, 2021",
       "year": 2021,
-      "citations": 135,
+      "citations": 134,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:5nxA0vEk-isC",
       "doi": "10.1007/s10853-020-05567-6"
     },
@@ -921,7 +921,7 @@
       "authors": "SA Siddique, M Arshad, S Naveed, MY Mehboob, M Adnan, R Hussain, ...",
       "venue": "RSC advances 11 (44), 27570-27582, 2021",
       "year": 2021,
-      "citations": 78,
+      "citations": 79,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:9ZlFYXVOiuMC",
       "doi": "10.1039/d1ra04529f"
     },
@@ -975,7 +975,7 @@
       "authors": "M Adnan, MY Mehboob, R Hussain, Z Irshad",
       "venue": "Energy & Fuels 35 (14), 11496-11506, 2021",
       "year": 2021,
-      "citations": 57,
+      "citations": 58,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:4DMP91E08xMC",
       "doi": "10.1021/acs.energyfuels.1c01431"
     },
@@ -984,7 +984,7 @@
       "authors": "A Bibi, S Muhammad, S UrRehman, S Bibi, S Bashir, K Ayub, M Adnan, ...",
       "venue": "ACS omega 6 (38), 24602, 2021",
       "year": 2021,
-      "citations": 56,
+      "citations": 57,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:dhFuZR0502QC",
       "doi": "10.1021/acsomega.1c03218"
     },
@@ -1056,7 +1056,7 @@
       "authors": "S Hussain, R Hussain, MY Mehboob, SAS Chatha, AI Hussain, A Umar, ...",
       "venue": "ACS omega 5 (13), 7641, 2020",
       "year": 2020,
-      "citations": 198,
+      "citations": 199,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:zYLM7Y9cAGgC",
       "doi": "10.1021/acsomega.0c00507"
     },
@@ -1065,7 +1065,7 @@
       "authors": "MY Mehboob, R Hussain, MU Khan, M Adnan, A Umar, MU Alvi, ...",
       "venue": "Computational and Theoretical Chemistry 1186, 112908, 2020",
       "year": 2020,
-      "citations": 181,
+      "citations": 180,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:YsMSGLbcyi4C",
       "doi": "10.1016/j.comptc.2020.112908"
     },
@@ -1074,7 +1074,7 @@
       "authors": "R Hussain, MU Khan, MY Mehboob, M Khalid, J Iqbal, K Ayub, M Adnan, ...",
       "venue": "ChemistrySelect 5 (17), 5022-5034, 2020",
       "year": 2020,
-      "citations": 150,
+      "citations": 151,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:Tyk-4Ss8FVUC",
       "doi": "10.1002/slct.202000096"
     },
@@ -1083,7 +1083,7 @@
       "authors": "R Hussain, M Saeed, MY Mehboob, SU Khan, M Usman Khan, M Adnan, ...",
       "venue": "RSC advances 10 (35), 20595-20607, 2020",
       "year": 2020,
-      "citations": 144,
+      "citations": 146,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:W7OEmFMy1HYC",
       "doi": "10.1039/d0ra01059f"
     },
@@ -1146,7 +1146,7 @@
       "authors": "MY Mehboob, MU Khan, R Hussain, R Fatima, Z Irshad, M Adnan",
       "venue": "Journal of Theoretical and Computational Chemistry 19 (08), 2050034, 2020",
       "year": 2020,
-      "citations": 91,
+      "citations": 90,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:LkGwnXOMwfcC",
       "doi": "10.1142/s0219633620500340"
     },
