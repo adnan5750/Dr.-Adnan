@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "source": "Google Scholar",
   "profile": {
-    "citations": 5223,
+    "citations": 5237,
     "h_index": 44,
     "i10_index": 96
   },
@@ -12,7 +12,7 @@
       "authors": "M Hussain, H Naz, Z Irshad, R Hussain, HW Darwish, M Ahmed, ...",
       "venue": "Journal of Computational Biophysics and Chemistry 25 (11), 2469-2492, 2026",
       "year": 2026,
-      "citations": 19,
+      "citations": 20,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:08ZZubdj9fEC",
       "doi": "10.1142/S2737416526500183"
     },
@@ -21,7 +21,7 @@
       "authors": "A Shafiq, M Hussain, R Hussain, Z Irshad, HW Darwish, M Ahmed, ...",
       "venue": "Energy Technology 14 (1), e202501285, 2026",
       "year": 2026,
-      "citations": 11,
+      "citations": 12,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:tOudhMTPpwUC",
       "doi": "10.1002/ente.202501285"
     },
@@ -51,6 +51,15 @@
       "citations": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:geHnlv5EZngC",
       "doi": ""
+    },
+    {
+      "title": "Mechanistic insights into silver-doped gold clusters for advanced photonic and nonlinear optical response",
+      "authors": "F Hussain, R Hussain, Z Irshad, K Ayub, M Imran, M Ahmad, M Adnan",
+      "venue": "RSC advances 16 (48), 64642-64656, 2026",
+      "year": 2026,
+      "citations": 2,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:q3oQSFYPqjQC",
+      "doi": "10.1039/D6RA07257G"
     },
     {
       "title": "Investigating Charge-Carrier Dynamics in Heteroatom-Functionalized Triphenylamine Hole Transport Materials for Perovskite Solar Cells",
@@ -134,15 +143,6 @@
       "doi": ""
     },
     {
-      "title": "Mechanistic insights into silver-doped gold clusters for advanced photonic and nonlinear optical response",
-      "authors": "F Hussain, R Hussain, Z Irshad, K Ayub, M Imran, M Ahmad, M Adnan",
-      "venue": "RSC advances 16 (48), 64642-64656, 2026",
-      "year": 2026,
-      "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:q3oQSFYPqjQC",
-      "doi": "10.1039/D6RA07257G"
-    },
-    {
       "title": "Chemical Functionality Engineering of Anti‐Solvent Additives for Photostable Perovskite Solar Cells",
       "authors": "W Lee, M Adnan, Z Irshad, S Kim, S Yun, H Han, M Lee, DG Lee, H Son, ...",
       "venue": "Small, e76245, 2026",
@@ -174,7 +174,7 @@
       "authors": "MN Mustafa, F Hussain, M Hussain, R Hussain, K Ayub, S Muhammad, ...",
       "venue": "Advanced Theory and Simulations 8 (4), 2401202, 2025",
       "year": 2025,
-      "citations": 40,
+      "citations": 41,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:abG-DnoFyZgC",
       "doi": ""
     },
@@ -192,7 +192,7 @@
       "authors": "F Hussain, R Hussain, Z Irshad, M Hussain, MU Khan, J Yaqoob, K Ayub, ...",
       "venue": "The Journal of Physical Chemistry A 129 (34), 7853-7862, 2025",
       "year": 2025,
-      "citations": 34,
+      "citations": 36,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:WbkHhVStYXYC",
       "doi": "10.1021/acs.jpca.5c04139"
     },
@@ -242,6 +242,15 @@
       "doi": "10.1142/S2737416524500546"
     },
     {
+      "title": "Enhancing Optical and Optoelectronic Characteristics of Nonfused Ring-Containing Electron Acceptors for Efficient Organic Photovoltaics",
+      "authors": "H Naz, M Hussain, M Adnan, R Hussain, Z Irshad, HW Darwish, U Farooq, ...",
+      "venue": "The Journal of Physical Chemistry C 129 (26), 12204-12223, 2025",
+      "year": 2025,
+      "citations": 13,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:OU6Ihb5iCvQC",
+      "doi": "10.1021/acs.jpcc.5c03016"
+    },
+    {
       "title": "Development of cost-effective diphenylamine substituted hole transporting materials for organic and perovskite solar cells",
       "authors": "H Naz, M Adnan, Z Irshad, R Hussain, HW Darwish, J Yaqoob",
       "venue": "Materials Science in Semiconductor Processing 186, 109089, 2025",
@@ -249,15 +258,6 @@
       "citations": 13,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:f2IySw72cVMC",
       "doi": ""
-    },
-    {
-      "title": "Enhancing Optical and Optoelectronic Characteristics of Nonfused Ring-Containing Electron Acceptors for Efficient Organic Photovoltaics",
-      "authors": "H Naz, M Hussain, M Adnan, R Hussain, Z Irshad, HW Darwish, U Farooq, ...",
-      "venue": "The Journal of Physical Chemistry C 129 (26), 12204-12223, 2025",
-      "year": 2025,
-      "citations": 12,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:OU6Ihb5iCvQC",
-      "doi": "10.1021/acs.jpcc.5c03016"
     },
     {
       "title": "Deciphering the Role of Rhodanine Flanked Non-Fullerene Acceptor Molecules for Efficient Organic Photovoltaics",
@@ -296,6 +296,15 @@
       "doi": "10.1016/j.matchemphys.2025.130611"
     },
     {
+      "title": "Structure–property relationship and design of carbazole naphthalene-based linear materials for organic and perovskite photovoltaics",
+      "authors": "A Ghaffar, Z Irshad, R Hussain, A Ghaffar, HW Darwish, MMA Iqbal, ...",
+      "venue": "RSC advances 15 (41), 34049-34067, 2025",
+      "year": 2025,
+      "citations": 7,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:K3LRdlH-MEoC",
+      "doi": "10.1039/D5RA06095H"
+    },
+    {
       "title": "Molecular Designing and Simulation‐Driven Exploration of Benzotrithiophene‐Based Semiconductors for Organic Photovoltaics",
       "authors": "RM Ahmed, M Adnan, Z Irshad, R Hussain, HW Darwish, J Lim",
       "venue": "ChemistrySelect 10 (6), e202402291, 2025",
@@ -321,15 +330,6 @@
       "citations": 6,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:l7t_Zn2s7bgC",
       "doi": "10.1039/D5TA05217C"
-    },
-    {
-      "title": "Structure–property relationship and design of carbazole naphthalene-based linear materials for organic and perovskite photovoltaics",
-      "authors": "A Ghaffar, Z Irshad, R Hussain, A Ghaffar, HW Darwish, MMA Iqbal, ...",
-      "venue": "RSC advances 15 (41), 34049-34067, 2025",
-      "year": 2025,
-      "citations": 5,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:K3LRdlH-MEoC",
-      "doi": "10.1039/D5RA06095H"
     },
     {
       "title": "Structural engineering of fluorene-based fused-ring containing molecular acceptors for efficient organic photovoltaics",
@@ -381,7 +381,7 @@
       "authors": "M Adnan, W Lee, Z Irshad, S Kim, S Yun, H Han, HS Chang, J Lim",
       "venue": "Small 20 (37), 2402268, 2024",
       "year": 2024,
-      "citations": 57,
+      "citations": 58,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:ZHo1McVdvXMC",
       "doi": "10.1002/smll.202402268"
     },
@@ -678,7 +678,7 @@
       "authors": "S Kousar, F Zafar, A Rani, R Hussain, J Iqbal, MA Abid, WUI Zafar, ...",
       "venue": "Journal of Physical Organic Chemistry 36 (11), e4557, 2023",
       "year": 2023,
-      "citations": 16,
+      "citations": 17,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:lSLTfruPkqcC",
       "doi": "10.1002/poc.4557"
     },
@@ -746,6 +746,15 @@
       "doi": "10.1016/j.mssp.2022.107010"
     },
     {
+      "title": "Insights into the nonlinear optical (NLO) response of pure Aum (2 ≥ m ≤ 7) and copper-doped Aum–xCux clusters",
+      "authors": "F Hussain, R Hussain, M Adnan, S Muhammad, Z Irshad, MU Khan, ...",
+      "venue": "RSC advances 12 (39), 25143-25153, 2022",
+      "year": 2022,
+      "citations": 58,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:Tiz5es2fbqcC",
+      "doi": "10.1039/D2RA03664A"
+    },
+    {
       "title": "Theoretical modelling of novel indandione-based donor molecules for organic solar cell applications",
       "authors": "MY Mehboob, R Hussain, M Adnan, U Farwa, Z Irshad, MRSA Janjua",
       "venue": "Journal of Physics and Chemistry of Solids 162, 110508, 2022",
@@ -753,15 +762,6 @@
       "citations": 58,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:IWHjjKOFINEC",
       "doi": "10.1016/j.jpcs.2021.110508"
-    },
-    {
-      "title": "Insights into the nonlinear optical (NLO) response of pure Aum (2 ≥ m ≤ 7) and copper-doped Aum–xCux clusters",
-      "authors": "F Hussain, R Hussain, M Adnan, S Muhammad, Z Irshad, MU Khan, ...",
-      "venue": "RSC advances 12 (39), 25143-25153, 2022",
-      "year": 2022,
-      "citations": 57,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:Tiz5es2fbqcC",
-      "doi": "10.1039/D2RA03664A"
     },
     {
       "title": "Simple preparation of highly efficient MAxFA1−xPbI3 perovskite films from an aqueous halide-free lead precursor by all dip-coating approach and application in …",
@@ -921,7 +921,7 @@
       "authors": "SA Siddique, M Arshad, S Naveed, MY Mehboob, M Adnan, R Hussain, ...",
       "venue": "RSC advances 11 (44), 27570-27582, 2021",
       "year": 2021,
-      "citations": 79,
+      "citations": 80,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IPrRziQAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=IPrRziQAAAAJ:9ZlFYXVOiuMC",
       "doi": "10.1039/d1ra04529f"
     },
